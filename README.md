@@ -116,11 +116,11 @@ I'm always looking for opportunities to learn new technologies, strengthen my te
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=TON_USERNAME&show_icons=true&hide_border=true&bg_color=0d1b2a&title_color=60a5fa&icon_color=457b9d&text_color=e0e1dd&rank_icon=github" height="165" alt="GitHub statistics"/>
+<img src="https://github-readme-stats.vercel.app/api?username=zirmiamira&show_icons=true&hide_border=true&bg_color=0d1b2a&title_color=60a5fa&icon_color=457b9d&text_color=e0e1dd&rank_icon=github" height="165" alt="GitHub statistics"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TON_USERNAME&layout=compact&hide_border=true&bg_color=0d1b2a&title_color=60a5fa&text_color=e0e1dd" height="165" alt="Top languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zirmiamira&layout=compact&hide_border=true&bg_color=0d1b2a&title_color=60a5fa&text_color=e0e1dd" height="165" alt="Top languages"/>
 
-<img src="https://streak-stats.demolab.com?user=TON_USERNAME&hide_border=true&background=0d1b2a&ring=60a5fa&fire=457b9d&currStreakLabel=60a5fa&sideLabels=e0e1dd&dates=adb5bd&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com?user=zirmiamira&hide_border=true&background=0d1b2a&ring=60a5fa&fire=457b9d&currStreakLabel=60a5fa&sideLabels=e0e1dd&dates=adb5bd&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub streak"/>
 
 </div>
 
