@@ -23,14 +23,12 @@ I enjoy building applications, exploring new technologies, designing intuitive u
 
 I'm also interested in the creative side of technology, particularly UI/UX design and video editing.
 
-✨ **What I enjoy:**
-
-- 🌐 Web development and software engineering.
-- 🎨 UI/UX design and creative interfaces.
-- 🎬 Video editing and multimedia creation.
+ **What I enjoy:**
+ 
 - 📊 Data analysis and visualization.
 - 🗄️ Database management and programming.
 - 💡 Algorithmic thinking and problem-solving.
+- 🔐 Cybersecurity and network technologies, including network security and system protection.
 
 🚀 *Always curious, always learning, always creating.*
 
@@ -48,6 +46,7 @@ I'm also interested in the creative side of technology, particularly UI/UX desig
 <td align="center" width="110"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="42" alt="JavaScript"/><br/><sub>JavaScript</sub></td>
 <td align="center" width="110"><img src="https://cdn.simpleicons.org/assemblyscript/007AAC" width="42" alt="Assembly"/><br/><sub>Assembly</sub></td>
 <td align="center" width="110"><img src="https://cdn.simpleicons.org/godotengine/478CBF" width="42" alt="GDScript"/><br/><sub>GDScript</sub></td>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="42" alt="JavaFX"/><br/><sub>JavaFX</sub></td>
 </tr>
 </table>
 
@@ -69,26 +68,25 @@ I'm also interested in the creative side of technology, particularly UI/UX desig
 <tr>
 <td align="center" width="110"><img src="https://cdn.simpleicons.org/postgresql/4169E1" width="42" alt="PostgreSQL"/><br/><sub>PostgreSQL</sub></td>
 <td align="center" width="110"><img src="https://cdn.simpleicons.org/mysql/4479A1" width="42" alt="SQL"/><br/><sub>SQL</sub></td>
-<td align="center" width="110"><img src="https://cdn.simpleicons.org/numpy/4D77CF" width="42" alt="NumPy"/><br/><sub>NumPy</sub></td>
-<td align="center" width="110"><img src="https://cdn.simpleicons.org/pandas/150458" width="42" alt="Pandas"/><br/><sub>Pandas</sub></td>
-<td align="center" width="110"><img src="https://cdn.simpleicons.org/powerbi/F2C811" width="42" alt="Power BI"/><br/><sub>Power BI</sub></td>
 </tr>
 </table>
-
+**Data Analysis & Machine Learning**
+<table>
+<tr>
+<td align="center" width="110"><img src="https://cdn.simpleicons.org/numpy/4D77CF" width="42"/><br/><sub>NumPy</sub></td>
+<td align="center" width="110"><img src="https://cdn.simpleicons.org/pandas/150458" width="42"/><br/><sub>Pandas</sub></td>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="42"/><br/><sub>Matplotlib</sub></td>
+<td align="center" width="110"><img src="https://cdn.simpleicons.org/tensorflow/FF6F00" width="42"/><br/><sub>TensorFlow</sub></td>
+<td align="center" width="110"><img src="https://cdn.simpleicons.org/powerbi/F2C811" width="42"/><br/><sub>Power BI</sub></td>
+</tr>
+</table>
 **UI/UX Design & Creative Tools**
-
 <table>
 <tr>
 <td align="center" width="110"><img src="https://cdn.simpleicons.org/figma/F24E1E" width="42" alt="Figma"/><br/><sub>Figma</sub></td>
 <td align="center" width="110"><img src="https://cdn.simpleicons.org/canva/00C4CC" width="42" alt="Canva"/><br/><sub>Canva</sub></td>
 </tr>
 </table>
-
-**Video Editing**
-
-- 🎬 Video Editing
-- ✂️ Video Montage
-- 🎨 Visual Storytelling
 
 **Development Tools**
 
