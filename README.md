@@ -2,12 +2,12 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14213d,50:1d3557,100:457b9d&height=220&section=header&text=ZIRMI%20Amira&fontSize=58&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Computer%20Science%20%7C%20Web%20Development%20%7C%20Data&descSize=17&descColor=dbeafe&descAlignY=58" width="100%" alt="Header"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=60A5FA&center=true&vCenter=true&width=750&lines=Computer+Science+Enthusiast;Web+Development;UI%2FUX+Design;Data+Analysis+%26+Visualization;Creative+Video+Editing;Always+Learning+%26+Building)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=60A5FA&center=true&vCenter=true&width=850&lines=Computer+Science+Enthusiast;Software+%26+Web+Development;Machine+Learning+%26+Artificial+Intelligence;Data+Science+%26+Analytics;Cybersecurity+%26+Network+Technologies;UI%2FUX+Design+%26+Innovation;Always+Learning+%26+Building)](https://git.io/typing-svg)
 
 <a href="https://github.com/zirmiamira">
   <img src="https://img.shields.io/badge/GitHub-1d3557?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="mailto:YOUR_EMAIL">
+<a href="zirmiamira@gmail.com">
   <img src="https://img.shields.io/badge/Email-457b9d?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
@@ -18,17 +18,16 @@
 ## 👩‍💻 About Me
 
 Hi! I'm **Amira ZIRMI**, a computer science enthusiast passionate about technology, software development, data and digital creativity.
+I enjoy exploring the different sides of computer science, from software and web development to data analysis, cybersecurity and computer networks. I love turning ideas into practical solutions, solving technical challenges and continuously discovering how technology works behind the scenes.
 
-I enjoy building applications, exploring new technologies, designing intuitive user experiences and transforming data into meaningful insights.
+What I'm passionate about:
 
-I'm also interested in the creative side of technology, particularly UI/UX design and video editing.
-
- **What I enjoy:**
- 
-- 📊 Data analysis and visualization.
-- 🗄️ Database management and programming.
-- 💡 Algorithmic thinking and problem-solving.
-- 🔐 Cybersecurity and network technologies, including network security and system protection.
+  - **Software & Web Development** — Building applications, writing code and creating functional digital solutions.
+  - **Data Analysis & Visualization** — Exploring datasets, extracting meaningful insights and transforming data into clear visual representations.
+  - **Databases & Algorithms** — Working with data, understanding database systems and developing logical problem-solving skills.
+  - **UI/UX & Digital Creativity** — Designing intuitive user experiences, creating visual content and experimenting with creative tools.
+  - **Cybersecurity** — Exploring information security, ethical hacking, vulnerability awareness and system protection.
+  - **Computer Networks** — Learning about network architecture, communication protocols, infrastructure and network security.
 
 🚀 *Always curious, always learning, always creating.*
 
