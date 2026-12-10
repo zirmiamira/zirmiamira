@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14213d,50:1d3557,100:457b9d&height=220&section=header&text=ZIRMI%20Amira&fontSize=58&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Computer%20Science%20%7C%20Web%20Development%20%7C%20Data&descSize=17&descColor=dbeafe&descAlignY=58" width="100%" alt="Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14213d,50:1d3557,100:457b9d&height=220&section=header&text=ZIRMI%20Amira&fontSize=58&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Computer%20Science%20%7C%20Data%20Science%20%7C%20Cybersecurity%20%26%20Networking&descSize=17&descColor=dbeafe&descAlignY=58" width="100%" alt="Header"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=60A5FA&center=true&vCenter=true&width=850&lines=Computer+Science+Enthusiast;Software+%26+Web+Development;Machine+Learning+%26+Artificial+Intelligence;Data+Science+%26+Analytics;Cybersecurity+%26+Network+Technologies;UI%2FUX+Design+%26+Innovation;Always+Learning+%26+Building)](https://git.io/typing-svg)
 
