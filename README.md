@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b3954,35:087e8b,70:20a39e,100:9ad1d4&height=230&section=header&text=ZIRMI%20Amira&fontSize=60&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Computer%20Science%20%7C%20Data%20Science%20%7C%20Cybersecurity%20%26%20Networking&descSize=17&descColor=d9f3f4&descAlignY=59" width="100%" alt="ZIRMI Amira — Computer Science, Data Science, Cybersecurity and Networking">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b3954,35:2563eb,70:6366f1,100:a78bfa&height=220&section=header&text=Amira%20ZIRMI&fontSize=56&fontColor=e8f5e9&fontAlignY=36&animation=fadeIn&desc=Computer%20Science%20Student%20%7C%20AI%20%7C%20Cybersecurity%20and%20Networking&descSize=18&descColor=95d5b2&descAlignY=58" width="100%" alt="header" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1200&color=20A39E&center=true&vCenter=true&width=780&lines=Exploring+the+world+of+Computer+Science;Turning+data+into+meaningful+insights;Building+useful+software+and+digital+experiences;Learning+Cybersecurity+%26+Computer+Networks)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1200&color=4facfe&center=true&vCenter=true&width=780&lines=Exploring+the+world+of+Computer+Science;Turning+data+into+meaningful+insights;Building+useful+software+and+digital+experiences;Learning+Cybersecurity+%26+Computer+Networks)](https://git.io/typing-svg)
 
 [![GitHub](https://img.shields.io/badge/GitHub-0b3954?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zirmiamira)
 [![Email](https://img.shields.io/badge/Email-087e8b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zirmiamira@gmail.com)
@@ -46,71 +46,41 @@ class AmiraZIRMI:
 
 ## 🧪 Tech Stack
 
-### Programming Languages
+<div align="center">
 
-<p>
-  <img src="https://cdn.simpleicons.org/python/3776AB" width="42" alt="Python" title="Python">
-  <img src="https://cdn.simpleicons.org/c/A8B9CC" width="42" alt="C" title="C">
-  <img src="https://cdn.simpleicons.org/java/ED8B00" width="42" alt="Java" title="Java">
-  <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="42" alt="JavaScript" title="JavaScript">
-  <img src="https://cdn.simpleicons.org/godotengine/478CBF" width="42" alt="Godot" title="Godot">
-  <img src="https://cdn.simpleicons.org/assemblyscript/007AAC" width="42" alt="AssemblyScript" title="AssemblyScript">
-</p>
+###  Programming Languages
 
-### Web Development
+<table>   <tr>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/python/3776AB" width="45" alt="Python"><br>       <sub><b>Python</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/c/659AD2" width="45" alt="C"><br>       <sub><b>C</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/java/ED8B00" width="45" alt="Java"><br>       <sub><b>Java</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="45" alt="JavaScript"><br>       <sub><b>JavaScript</b></sub>     </td>   </tr> </table>
 
-<p>
-  <img src="https://cdn.simpleicons.org/html5/E34F26" width="42" alt="HTML5" title="HTML5">
-  <img src="https://cdn.simpleicons.org/css3/1572B6" width="42" alt="CSS3" title="CSS3">
-  <img src="https://cdn.simpleicons.org/php/777BB4" width="42" alt="PHP" title="PHP">
-  <img src="https://cdn.simpleicons.org/json/ffffff" width="42" alt="JSON" title="JSON">
-  <img src="https://cdn.simpleicons.org/openapi/6BA539" width="42" alt="REST API" title="REST API">
-</p>
+### 🌐 Web Development
 
-### Databases
+<table>   <tr>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/html5/E34F26" width="45" alt="HTML5"><br>       <sub><b>HTML5</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/css3/1572B6" width="45" alt="CSS3"><br>       <sub><b>CSS3</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/php/777BB4" width="45" alt="PHP"><br>       <sub><b>PHP</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/json/3776AB" width="45" alt="JSON"><br>       <sub><b>JSON</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/openapi/6BA539" width="45" alt="REST API"><br>       <sub><b>REST API</b></sub>     </td>   </tr> </table>
 
-<p>
-  <img src="https://cdn.simpleicons.org/postgresql/4169E1" width="42" alt="PostgreSQL" title="PostgreSQL">
-  <img src="https://cdn.simpleicons.org/mysql/4479A1" width="42" alt="MySQL" title="MySQL">
-</p>
+### 🗄️ Databases
 
-### Data Analysis & Visualization
+<table>   <tr>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/postgresql/4169E1" width="45" alt="PostgreSQL"><br>       <sub><b>PostgreSQL</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/mysql/4479A1" width="45" alt="MySQL"><br>       <sub><b>MySQL</b></sub>     </td>   </tr> </table>
 
-<p>
-  <img src="https://cdn.simpleicons.org/powerbi/F2C811" width="42" alt="Power BI" title="Power BI">
-  <img src="https://cdn.simpleicons.org/numpy/4D77CF" width="42" alt="NumPy" title="NumPy">
-  <img src="https://cdn.simpleicons.org/pandas/150458" width="42" alt="Pandas" title="Pandas">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="42" alt="Matplotlib" title="Matplotlib">
-</p>
+### 📊 Data Analysis & Visualization
 
-### Cybersecurity & Networking
+<table>   <tr>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/powerbi/F2C811" width="45" alt="Power BI"><br>       <sub><b>Power BI</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/numpy/4D77CF" width="45" alt="NumPy"><br>       <sub><b>NumPy</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/pandas/150458" width="45" alt="Pandas"><br>       <sub><b>Pandas</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="45" alt="Matplotlib"><br>       <sub><b>Matplotlib</b></sub>     </td>   </tr> </table>
 
-<p>
-  <img src="https://cdn.simpleicons.org/linux/FCC624" width="42" alt="Linux" title="Linux">
-  <img src="https://cdn.simpleicons.org/wireshark/1679A7" width="42" alt="Wireshark" title="Wireshark">
-  <img src="https://cdn.simpleicons.org/cisco/1BA0D7" width="42" alt="Cisco" title="Cisco">
-</p>
+### 🔐 Cybersecurity & Networking
 
-### UI/UX Design & Creative Tools
+<table>   <tr>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/linux/FCC624" width="45" alt="Linux"><br>       <sub><b>Linux</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/wireshark/1679A7" width="45" alt="Wireshark"><br>       <sub><b>Wireshark</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/cisco/1BA0D7" width="45" alt="Cisco"><br>       <sub><b>Cisco</b></sub>     </td>   </tr> </table>
 
-<p>
-  <img src="https://cdn.simpleicons.org/figma/F24E1E" width="42" alt="Figma" title="Figma">
-  <img src="https://cdn.simpleicons.org/canva/00C4CC" width="42" alt="Canva" title="Canva">
-</p>
+### 🎨 UI/UX Design & Creative Tools
 
-### Development Tools
+<table>   <tr>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/figma/F24E1E" width="45" alt="Figma"><br>       <sub><b>Figma</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/canva/00C4CC" width="45" alt="Canva"><br>       <sub><b>Canva</b></sub>     </td>   </tr> </table>
 
-<p>
-  <img src="https://cdn.simpleicons.org/git/F05032" width="42" alt="Git" title="Git">
-  <img src="https://cdn.simpleicons.org/github/ffffff" width="42" alt="GitHub" title="GitHub">
-</p>
+### 🛠️ Development Tools
 
-### Frameworks & Libraries
+<table>   <tr>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/git/F05032" width="45" alt="Git"><br>       <sub><b>Git</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/github/181717" width="45" alt="GitHub"><br>       <sub><b>GitHub</b></sub>     </td>   </tr> </table>
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="42" alt="JavaFX" title="JavaFX">
-  <img src="https://cdn.simpleicons.org/tensorflow/FF6F00" width="42" alt="TensorFlow" title="TensorFlow">
-</p>
+### ⚙️ Frameworks & Libraries
+
+<table>   <tr>     <td align="center" width="120">       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45" alt="JavaFX"><br>       <sub><b>JavaFX</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/tensorflow/FF6F00" width="45" alt="TensorFlow"><br>       <sub><b>TensorFlow</b></sub>     </td>   </tr> </table>
+
+</div>
 
 ---
 
@@ -157,6 +127,6 @@ class AmiraZIRMI:
 
 *Learning something new every day. Building something better every step.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b3954,35:087e8b,70:20a39e,100:9ad1d4&height=130&section=footer&animation=fadeIn" width="100%" alt="Footer">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b3954,35:2563eb,70:6366f1,100:a78bfa&height=130&section=footer&animation=fadeIn" width="100%" alt="Footer">
 
 </div>
