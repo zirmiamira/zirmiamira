@@ -41,7 +41,7 @@ What I'm passionate about:
 <tr>
 <td align="center" width="110"><img src="https://cdn.simpleicons.org/python/3776AB" width="42" alt="Python"/><br/><sub>Python</sub></td>
 <td align="center" width="110"><img src="https://cdn.simpleicons.org/c/A8B9CC" width="42" alt="C"/><br/><sub>C</sub></td>
-<td align="center" width="110"><img src="https://cdn.simpleicons.org/java/ED8B00" width="42" alt="Java"/><br/><sub>Java</sub></td>
+<td align="center" width="110"><img src="	https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/java.svg" width="42" alt="Java"/><br/><sub>Java</sub></td>
 <td align="center" width="110"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="42" alt="JavaScript"/><br/><sub>JavaScript</sub></td>
 <td align="center" width="110"><img src="https://cdn.simpleicons.org/godotengine/478CBF" width="42" alt="GDScript"/><br/><sub>GDScript</sub></td>
 <td align="center" width="110"><img src="https://cdn.simpleicons.org/assemblyscript/007AAC" width="42" alt="AssemblyScript"/><br/><sub>AssemblyScript</sub></td>
