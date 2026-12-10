@@ -7,7 +7,7 @@
 <a href="https://github.com/zirmiamira">
   <img src="https://img.shields.io/badge/GitHub-1d3557?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="zirmiamira@gmail.com">
+<a href="mailto:zirmiamira@gmail.com">
   <img src="https://img.shields.io/badge/Email-457b9d?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
@@ -43,9 +43,8 @@ What I'm passionate about:
 <td align="center" width="110"><img src="https://cdn.simpleicons.org/c/A8B9CC" width="42" alt="C"/><br/><sub>C</sub></td>
 <td align="center" width="110"><img src="https://cdn.simpleicons.org/java/ED8B00" width="42" alt="Java"/><br/><sub>Java</sub></td>
 <td align="center" width="110"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="42" alt="JavaScript"/><br/><sub>JavaScript</sub></td>
-<td align="center" width="110"><img src="https://cdn.simpleicons.org/assemblyscript/007AAC" width="42" alt="Assembly"/><br/><sub>Assembly</sub></td>
 <td align="center" width="110"><img src="https://cdn.simpleicons.org/godotengine/478CBF" width="42" alt="GDScript"/><br/><sub>GDScript</sub></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="42" alt="JavaFX"/><br/><sub>JavaFX</sub></td>
+<td align="center" width="110"><img src="https://cdn.simpleicons.org/assemblyscript/007AAC" width="42" alt="AssemblyScript"/><br/><sub>AssemblyScript</sub></td>
 </tr>
 </table>
 
@@ -56,29 +55,69 @@ What I'm passionate about:
 <td align="center" width="110"><img src="https://cdn.simpleicons.org/html5/E34F26" width="42" alt="HTML5"/><br/><sub>HTML5</sub></td>
 <td align="center" width="110"><img src="https://cdn.simpleicons.org/css3/1572B6" width="42" alt="CSS3"/><br/><sub>CSS3</sub></td>
 <td align="center" width="110"><img src="https://cdn.simpleicons.org/php/777BB4" width="42" alt="PHP"/><br/><sub>PHP</sub></td>
-<td align="center" width="110"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="42" alt="JavaScript"/><br/><sub>JavaScript</sub></td>
-<td align="center" width="110"><img src="https://cdn.simpleicons.org/json/ffffff" width="42" alt="JSON"/><br/><sub>REST APIs</sub></td>
+<td align="center" width="110"><img src="https://cdn.simpleicons.org/json/ffffff" width="42" alt="JSON"/><br/><sub>JSON</sub></td>
+<td align="center" width="110"><img src="https://cdn.simpleicons.org/openapi/6BA539" width="42" alt="REST API"/><br/><sub>REST APIs</sub></td>
 </tr>
 </table>
 
-**Databases & Data Analysis**
+**Databases**
 
 <table>
 <tr>
-<td align="center" width="110"><img src="https://cdn.simpleicons.org/postgresql/4169E1" width="42" alt="PostgreSQL"/><br/><sub>PostgreSQL</sub></td>
-<td align="center" width="110"><img src="https://cdn.simpleicons.org/mysql/4479A1" width="42" alt="SQL"/><br/><sub>SQL</sub></td>
+<td align="center" width="110">
+<img src="https://cdn.simpleicons.org/postgresql/4169E1" width="42" alt="PostgreSQL"/>
+<br/><sub>PostgreSQL</sub>
+</td>
+<td align="center" width="110">
+<img src="https://cdn.simpleicons.org/mysql/4479A1" width="42" alt="MySQL"/>
+<br/><sub>MySQL</sub>
+</td>
 </tr>
 </table>
-**Data Analysis & Machine Learning**
+
+**Data Analysis & Visualization**
+
 <table>
 <tr>
-<td align="center" width="110"><img src="https://cdn.simpleicons.org/numpy/4D77CF" width="42"/><br/><sub>NumPy</sub></td>
-<td align="center" width="110"><img src="https://cdn.simpleicons.org/pandas/150458" width="42"/><br/><sub>Pandas</sub></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="42"/><br/><sub>Matplotlib</sub></td>
-<td align="center" width="110"><img src="https://cdn.simpleicons.org/tensorflow/FF6F00" width="42"/><br/><sub>TensorFlow</sub></td>
-<td align="center" width="110"><img src="https://cdn.simpleicons.org/powerbi/F2C811" width="42"/><br/><sub>Power BI</sub></td>
+<td align="center" width="110">
+<img src="https://cdn.simpleicons.org/powerbi/F2C811" width="42" alt="Power BI"/>
+<br/><sub>Power BI</sub>
+</td>
+<td align="center" width="110">
+<img src="https://cdn.simpleicons.org/numpy/4D77CF" width="42" alt="NumPy"/>
+<br/><sub>NumPy</sub>
+</td>
+<td align="center" width="110">
+<img src="https://cdn.simpleicons.org/pandas/150458" width="42" alt="Pandas"/>
+<br/><sub>Pandas</sub>
+</td>
+<td align="center" width="110">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="42" alt="Matplotlib"/>
+<br/><sub>Matplotlib</sub>
+</td>
 </tr>
 </table>
+
+**Cybersecurity & Networking**
+
+<table>
+<tr>
+<td align="center" width="110">
+<img src="https://cdn.simpleicons.org/linux/FCC624" width="42" alt="Linux"/>
+<br/><sub>Linux</sub>
+</td>
+<td align="center" width="110">
+<img src="https://cdn.simpleicons.org/wireshark/1679A7" width="42" alt="Wireshark"/>
+<br/><sub>Wireshark</sub>
+</td>
+<td align="center" width="110">
+<img src="https://cdn.simpleicons.org/cisco/1BA0D7" width="42" alt="Cisco"/>
+<br/><sub>Cisco</sub>
+</td>
+</tr>
+</table>
+
+
 **UI/UX Design & Creative Tools**
 <table>
 <tr>
@@ -93,6 +132,21 @@ What I'm passionate about:
 <tr>
 <td align="center" width="110"><img src="https://cdn.simpleicons.org/git/F05032" width="42" alt="Git"/><br/><sub>Git</sub></td>
 <td align="center" width="110"><img src="https://cdn.simpleicons.org/github/ffffff" width="42" alt="GitHub"/><br/><sub>GitHub</sub></td>
+</tr>
+</table>
+
+**Frameworks & Libraries**
+
+<table>
+<tr>
+<td align="center" width="110">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="42" alt="JavaFX"/>
+<br/><sub>JavaFX</sub>
+</td>
+<td align="center" width="110">
+<img src="https://cdn.simpleicons.org/tensorflow/FF6F00" width="42" alt="TensorFlow"/>
+<br/><sub>TensorFlow</sub>
+</td>
 </tr>
 </table>
 
