@@ -52,31 +52,31 @@ class AmiraZIRMI:
 
 <table>   <tr>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/python/3776AB" width="45" alt="Python"><br>       <sub><b>Python</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/c/659AD2" width="45" alt="C"><br>       <sub><b>C</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/java/ED8B00" width="45" alt="Java"><br>       <sub><b>Java</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="45" alt="JavaScript"><br>       <sub><b>JavaScript</b></sub>     </td>   </tr> </table>
 
-### 🌐 Web Development
+###  Web Development
 
 <table>   <tr>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/html5/E34F26" width="45" alt="HTML5"><br>       <sub><b>HTML5</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/css3/1572B6" width="45" alt="CSS3"><br>       <sub><b>CSS3</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/php/777BB4" width="45" alt="PHP"><br>       <sub><b>PHP</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/json/3776AB" width="45" alt="JSON"><br>       <sub><b>JSON</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/openapi/6BA539" width="45" alt="REST API"><br>       <sub><b>REST API</b></sub>     </td>   </tr> </table>
 
-### 🗄️ Databases
+###  Databases
 
 <table>   <tr>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/postgresql/4169E1" width="45" alt="PostgreSQL"><br>       <sub><b>PostgreSQL</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/mysql/4479A1" width="45" alt="MySQL"><br>       <sub><b>MySQL</b></sub>     </td>   </tr> </table>
 
-### 📊 Data Analysis & Visualization
+###  Data Analysis & Visualization
 
 <table>   <tr>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/powerbi/F2C811" width="45" alt="Power BI"><br>       <sub><b>Power BI</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/numpy/4D77CF" width="45" alt="NumPy"><br>       <sub><b>NumPy</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/pandas/150458" width="45" alt="Pandas"><br>       <sub><b>Pandas</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="45" alt="Matplotlib"><br>       <sub><b>Matplotlib</b></sub>     </td>   </tr> </table>
 
-### 🔐 Cybersecurity & Networking
+###  Cybersecurity & Networking
 
 <table>   <tr>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/linux/FCC624" width="45" alt="Linux"><br>       <sub><b>Linux</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/wireshark/1679A7" width="45" alt="Wireshark"><br>       <sub><b>Wireshark</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/cisco/1BA0D7" width="45" alt="Cisco"><br>       <sub><b>Cisco</b></sub>     </td>   </tr> </table>
 
-### 🎨 UI/UX Design & Creative Tools
+###  UI/UX Design & Creative Tools
 
 <table>   <tr>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/figma/F24E1E" width="45" alt="Figma"><br>       <sub><b>Figma</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/canva/00C4CC" width="45" alt="Canva"><br>       <sub><b>Canva</b></sub>     </td>   </tr> </table>
 
-### 🛠️ Development Tools
+###  Development Tools
 
 <table>   <tr>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/git/F05032" width="45" alt="Git"><br>       <sub><b>Git</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/github/181717" width="45" alt="GitHub"><br>       <sub><b>GitHub</b></sub>     </td>   </tr> </table>
 
-### ⚙️ Frameworks & Libraries
+###  Frameworks & Libraries
 
 <table>   <tr>     <td align="center" width="120">       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45" alt="JavaFX"><br>       <sub><b>JavaFX</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/tensorflow/FF6F00" width="45" alt="TensorFlow"><br>       <sub><b>TensorFlow</b></sub>     </td>   </tr> </table>
 
