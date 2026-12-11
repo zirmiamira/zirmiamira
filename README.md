@@ -127,6 +127,6 @@ class AmiraZIRMI:
 
 *Learning something new every day. Building something better every step.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b3954,35:2563eb,70:6366f1,100:a78bfa&height=130&section=footer&animation=fadeIn" width="100%" alt="Footer">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b3954,35:2563eb,70:6366f1,100:a78bfa&height=130&section=footer&animation=fadeIn" width="100%" alt="Footer"/>
 
 </div>
