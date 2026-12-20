@@ -50,7 +50,7 @@ class AmiraZIRMI:
 
 ###  Programming Languages
 
-<table>   <tr>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/python/3776AB" width="45" alt="Python"><br>       <sub><b>Python</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/c/659AD2" width="45" alt="C"><br>       <sub><b>C</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/java/ED8B00" width="45" alt="Java"><br>       <sub><b>Java</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="45" alt="JavaScript"><br>       <sub><b>JavaScript</b></sub>     </td>   </tr> </table>
+<table>   <tr>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/python/3776AB" width="45" alt="Python"><br>       <sub><b>Python</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/c/659AD2" width="45" alt="C"><br>       <sub><b>C</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"  width="45" alt="Java"><br>       <sub><b>Java</b></sub>     </td>     <td align="center" width="120">       <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="45" alt="JavaScript"><br>       <sub><b>JavaScript</b></sub>     </td>   </tr> </table>
 
 ###  Web Development
 
